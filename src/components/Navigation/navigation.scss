@@ -1,0 +1,45 @@
+nav{
+    display:flex;
+    flex-direction: row;
+    height: 80px;
+    width: 100%;
+    border: 1px solid red;
+
+    align-items: center;
+    justify-content: space-between;
+
+    img{
+        height: 100%;
+    }
+}
+
+ul{
+    display:flex;
+    justify-content: center;
+    border: 2px solid red;
+    width: 80%;
+    justify-content: space-evenly;
+    list-style-type: none;
+}
+
+
+#theme-preference{
+    cursor: pointer;
+    #toggle-preference{
+    height: 41px;
+    width: 75px;
+    border: 2px solid #333;
+    border-radius: 35px;
+    display: flex;
+    align-items: center;
+    
+        #toggle-circle{
+            height: 35px;
+            width: 35px;
+            border-radius: 50%;
+            background-color: #333;
+            
+            margin-left:2px;
+        }
+    } 
+}
